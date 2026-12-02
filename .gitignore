@@ -16,3 +16,10 @@ shopease.env
 # docker-compose runtime folders (bind mounts)
 logs/
 backups/
+# SSH and certificate secrets
+*.pem
+*.ppk
+*.key
+*.p12
+*.jks
+.sonar/
