@@ -6,7 +6,7 @@
 
     <groupId>com.shopease</groupId>
     <artifactId>shopease</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.3</version>
     <packaging>war</packaging>
     <name>ShopEase E-Commerce</name>
     <description>E-Commerce web application (Spring MVC 6 + Servlet 6.1 + JSP + MySQL) for Apache Tomcat 11</description>
